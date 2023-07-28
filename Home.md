@@ -2,10 +2,17 @@
 
 # Roles
 
-@PeterChen13579 
+[@PeterChen13579](https://github.com/PeterChen13579) - Developer
 
-@selcukemiravci
+- Discord ChatBot exploration
 
+[@selcukemiravci](https://github.com/selcukemiravci) - Developer / Project Managers
+
+[@morganbergen](https://github.com/morganbergen) - Developer / Organizer
+
+- langChain exploration
+
+[@morganbergen]() - Developer / Organizer
 
 
 # System Requirements
