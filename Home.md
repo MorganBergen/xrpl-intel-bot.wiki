@@ -8,7 +8,7 @@
 
 [@selcukemiravci](https://github.com/selcukemiravci) - Developer / Project Managers
 
-[@morganbergen](https://github.com/morganbergen) - Developer / Organizer
+[@joseph](https://github.com/) - Developer
 
 - langChain exploration
 
