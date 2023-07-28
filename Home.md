@@ -21,3 +21,7 @@
 2. Train the LLM based on XRPL documentation [eg.](https://github.com/XRPLF/xrpl-dev-portal/tree/master/content/concepts) 
 
 3. Utilizing [LangChain](https://python.langchain.com/docs/get_started/installation) 
+
+###  Team Planning Doc
+
+[Google Doc](https://docs.google.com/document/d/1QKb7IOxYfi0bLZ8MTtfOdAr3KZsdndZDbE8Ax2lclcg/edit)
