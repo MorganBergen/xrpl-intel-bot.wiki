@@ -1,18 +1,18 @@
 # General
 
-# Roles
+# Current Roles
 
 [@PeterChen13579](https://github.com/PeterChen13579) - Developer
 
-- Discord ChatBot exploration
+-  [Javascript discord bot tutorial](https://www.freecodecamp.org/news/create-a-discord-bot-with-javascript-nodejs/)
 
 [@selcukemiravci](https://github.com/selcukemiravci) - Developer / Project Managers
 
-[@joseph](https://github.com/) - Developer
+[@Morganbergen](https://github.com/morganbergen) - Developer
 
-- langChain exploration
+- [langchain](https://python.langchain.com/docs/modules/data_connection/retrievers/web_research) exploration
 
-[@morganbergen]() - Developer / Organizer
+[@Josephtw0305](https://github.com/Josephtw0305) - Developer / Organizer
 
 
 # System Requirements
