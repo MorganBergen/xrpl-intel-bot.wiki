@@ -12,6 +12,8 @@
 
 - [langchain](https://python.langchain.com/docs/modules/data_connection/retrievers/web_research) exploration
 
+- [quickstart openai](https://platform.openai.com/docs/quickstart/build-your-application)
+
 [@Josephtw0305](https://github.com/Josephtw0305) - Developer / Organizer
 
 
